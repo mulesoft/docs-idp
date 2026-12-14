@@ -110,7 +110,7 @@ Generic document actions with *Customize Schema* enabled can analyze the followi
 
 You upload, configure, and run these files the same way as any other file type. For supported formats, see xref:quotas-and-limits.adoc[].
 
-IDP doesn't read these files directly. Before extraction, IDP converts the file to a PDF, and the model analyzes that PDF. For Excel workbooks and CSV files, IDP uses A4 landscape pages with its own pagination. As a result:
+IDP doesn't read these files directly. Before extraction, IDP converts the file to a PDF, and the model analyzes that PDF. IDP uses A4 landscape pages with its own pagination. As a result:
 
 * The page layout and page count of the converted PDF can differ from what you see in Excel, Word, PowerPoint, or a CSV viewer.
 * A table that spans multiple sheets, print areas, or slides can split across pages.
