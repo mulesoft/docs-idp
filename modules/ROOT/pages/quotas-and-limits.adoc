@@ -6,12 +6,15 @@ The following table shows the quotas and limitations of the IDP service:
 |===
 | Limit | Description
 | Accepted File Formats 
-a| PDF, PNG, JPG, TIFF (150 DPI or more recommended), XLSX, DOCX, PPTX +
+a| PDF, PNG, JPG, TIFF (150 DPI or more recommended), XLSX, DOCX, PPTX, CSV +
 The document action builder does not support previewing TIFF files. However, you can extract data and review results from these files.
 
 [NOTE]
 ====
-IDP supports XLSX, DOCX, and PPTX files when using Generic document actions with *Customize Schema* enabled. IDP doesn't support legacy formats (.xls, .doc, .ppt), macro-enabled formats (.xlsm, .docm, .pptm), or password-protected files.
+IDP supports XLSX, DOCX, PPTX, and CSV files when using Generic document actions with *Customize Schema* enabled. IDP doesn't support legacy formats (.xls, .doc, .ppt), macro-enabled formats (.xlsm, .docm, .pptm), or password-protected files.
+
+For additional support details, see xref:analyzing-documents-with-einstein.adoc#office-files[Microsoft Office and CSV File Types Support].
+
 ====
 | File Size Limits
 a|

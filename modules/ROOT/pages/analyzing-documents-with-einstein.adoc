@@ -99,23 +99,36 @@ After you finish configuring the output schema for your documents, add reviewers
 Some models provide self-reported confidence scores, which become less reliable as the document action gets more complex. See xref:supported-models.adoc#confidence-scores[Confidence Scores by Model] for additional information.
 
 [[office-files]]
-== Microsoft Office File Types Support
+== Supported Office and CSV File Types
 
-Generic document actions with *Customize Schema* enabled can analyze the following Microsoft Office file types:
+Generic document actions with *Customize Schema* enabled can analyze the following file types:
 
 * Excel (.xlsx)
 * Word (.docx)
 * PowerPoint (.pptx)
+* CSV (.csv)
 
 You upload, configure, and run these files the same way as any other file type. For supported formats, see xref:quotas-and-limits.adoc[].
 
-IDP doesn't read Office files directly. Before extraction, IDP converts the file to a PDF, and the model analyzes that PDF. For Excel workbooks, IDP uses A4 landscape pages with its own pagination. As a result:
+IDP doesn't read these files directly. Before extraction, IDP converts the file to a PDF, and the model analyzes that PDF. For Excel workbooks and CSV files, IDP uses A4 landscape pages with its own pagination. As a result:
 
-* The page layout and page count of the converted PDF can differ from what you see in Excel, Word, or PowerPoint.
+* The page layout and page count of the converted PDF can differ from what you see in Excel, Word, PowerPoint, or a CSV viewer.
 * A table that spans multiple sheets, print areas, or slides can split across pages.
 * A large or dense file can cause the model to omit or alter data. If the results are incomplete, split the file into smaller files.
 
 IDP doesn't support legacy formats (.xls, .doc, .ppt), macro-enabled formats (.xlsm, .docm, .pptm), or password-protected files.
+
+[[csv-delimiters]]
+=== CSV Delimiters
+
+IDP automatically detects the delimiter in a CSV file. Supported delimiters are:
+
+* Comma (,)
+* Semicolon (;)
+* Tab
+* Pipe (|)
+
+If IDP can't determine a single delimiter, it rejects the file. Files that use a comma as the decimal separator are often affected. For example, in the row `Price;1,50`, the comma and the semicolon are both candidates to be the delimiter. To avoid this ambiguity, enclose values that contain decimal commas in double quotation marks, such as `Price;"1,50"`.
 
 [[settings]]
 == Configure Document Action Settings
