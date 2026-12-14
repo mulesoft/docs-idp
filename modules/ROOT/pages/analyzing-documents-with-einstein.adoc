@@ -99,7 +99,7 @@ After you finish configuring the output schema for your documents, add reviewers
 Some models provide self-reported confidence scores, which become less reliable as the document action gets more complex. See xref:supported-models.adoc#confidence-scores[Confidence Scores by Model] for additional information.
 
 [[office-files]]
-== Supported Office and CSV File Types
+== Supported Microsoft Office and CSV File Types
 
 Generic document actions with *Customize Schema* enabled can analyze the following file types:
 
