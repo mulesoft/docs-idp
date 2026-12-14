@@ -13,7 +13,7 @@ The document action builder does not support previewing TIFF files. However, you
 ====
 IDP supports XLSX, DOCX, PPTX, and CSV files when using Generic document actions with *Customize Schema* enabled. IDP doesn't support legacy formats (.xls, .doc, .ppt), macro-enabled formats (.xlsm, .docm, .pptm), or password-protected files.
 
-For additional support details, see xref:analyzing-documents-with-einstein.adoc#office-files[Microsoft Office and CSV File Types Support].
+For additional support details, see xref:analyzing-documents-with-einstein.adoc#office-files[Supported Microsoft Office and CSV File Types].
 
 ====
 | File Size Limits
